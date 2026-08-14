@@ -9,7 +9,8 @@ The purpose of this repository is to document my learning journey, strengthen my
 * **Status:** Completed & Certified
 * **Certificate:** [View Certificate / Verification Link](https://freecodecamp.org/certification/senaadane/python-v9)
 ---
-<img width="1129" height="2043" alt="www freecodecamp org_certification_senaadane_python-v9" src="https://github.com/user-attachments/assets/93a6e709-8951-4d83-9cfb-0716ba0cb2a8" />
+
+<img width="1047" height="832" alt="www freecodecamp org_certification_senaadane_pythonv9" src="https://github.com/user-attachments/assets/778be890-0fd1-4c50-b703-c27293c4832d" />
 
 ---
 
